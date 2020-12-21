@@ -1,8 +1,8 @@
 ##  INTRODUCTION
-This repo contains some C++ codes to ilustrate language concepts and examples. Each code has to be compiled individually in order to be run.
+This repo contains some C++ codes to ilustrate language concepts and examples. Each code has to be compiled individually in order to be run once this is NOT a software project!
 
 ## FOLDER "language-concepts"
-Contains some codes with examples of important concepts of the language. Each code file has lots of comments within where useful information of subject related by the subfolder can be found.
+Contains some codes with examples of important concepts of the language. Most of code files also have lots of comments within where useful information of subject related by the subfolder can be found.
 
 ### Containers
 Knowledge of Containers:
@@ -17,12 +17,41 @@ Knowledge of Containers:
 * STACK (lifo)
 
 ### ErrorHandling
+Knowledge of Error Handling:
+* Why not simply use error codes
+* Exceptions
+* Constructor/destructor during stack unwinding
+* std::exception
+* Exception safety (basic, strong, no-throw guarantees)
+* Custom exceptin classes
 
 ### File-Stream
+Examples of file handling and use of stream (this one has little comments inside).
 
 ### Functor
+Examples of these very simple classes which overload function call operator "()".
 
 ### GenericAlgorithms
+Knowledge of generic algorithms (with standard and functor/lamba predicates):
+* find, find_if
+* sort
+* count, count_if
+* equal
+* min, max, minmax, min_element, max_element, minmax_element
+* upper_bound, lower_bound
+* pair
+* iota, accumulate, partial_sum, adjacent_difference, inner_product
+* fill
+* replace, replace_if
+* for_each
+* copy, copy_n, copy_if
+* transform
+* replace_copy, replace_copy_if
+* reverse, reverse_copy
+* remove, remove_if, erase
+* unique
+* set_intersection
+* next_permutation
 
 ### Inheritance-Polymorphism
 
