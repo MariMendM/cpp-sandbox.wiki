@@ -54,14 +54,44 @@ Knowledge of generic algorithms (with standard and functor/lamba predicates):
 * next_permutation
 
 ### Inheritance-Polymorphism
+Knowledge in Inheritance and Polymorphism:
+* Static type and dinamic binding
+* Virtual class management
+  * Virtual functions 
+  * Compiler's structure to manage virtual functions (vtable)
+  * Virtual destructors
+* Multiple Inheritance
+  * Independent multiple inheritance 
+  * Virtual functions
+  * Diamond inheritance problem
 
 ### Iterators
+Examples of iterators:
+* Read/write
+* Read only
+* Reverse
+* Stream
+* Insert
 
 ### LambdaFunctions
+Knowledge of lambda functions:
+* Structure
+* Arguments
+* Variable capturing
+* Inline/declared
 
 ### OverloadedOstreamOperator
+Examples of overload of ostream operator "<<".
 
 ### Pointers
+Knowledge of:
+* Traditional Pointers (C-standard)
+* Smart Pointers
+  * unique_ptr
+  * shared_ptr
+* Pointers in built in arrays
+* Pointers in classes
+* Pre/postfix operators
 
 ### RandomNumbers
 
