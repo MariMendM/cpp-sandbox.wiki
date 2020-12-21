@@ -3,6 +3,7 @@ This repo contains some C++ codes to illustrate language concepts and examples. 
 
 ## FOLDER "language-concepts"
 Contains some codes with examples of important concepts of the language. Most of code files also have lots of comments within where useful information of subject related by the sub folder can be found.
+Notice that some concepts does not belong necessarily to the subject where they are explained, but were put there merely because they were needed while explaining the major concept of the file.
 Follow the list of contents in alphabetical order.
 
 ### Containers
