@@ -1,8 +1,9 @@
 ##  INTRODUCTION
-This repo contains some C++ codes to ilustrate language concepts and examples. Each code has to be compiled individually in order to be run once this is NOT a software project!
+This repo contains some C++ codes to illustrate language concepts and examples. Each code has to be compiled individually in order to be run once this is NOT a software project!
 
 ## FOLDER "language-concepts"
-Contains some codes with examples of important concepts of the language. Most of code files also have lots of comments within where useful information of subject related by the subfolder can be found.
+Contains some codes with examples of important concepts of the language. Most of code files also have lots of comments within where useful information of subject related by the sub folder can be found.
+Follow the list of contents in alphabetical order.
 
 ### Containers
 Knowledge of Containers:
@@ -16,6 +17,17 @@ Knowledge of Containers:
 * QUEUE, PRIORITY_QUEUE (fifo)
 * STACK (lifo)
 
+### CopyMoveSemantics
+Knowledge of where language performs copy operations and how they can be turned into move operations for performance:
+* Where to find copy operations in traditional C++
+* Copy elision optimization by compiler
+* LValues, RValues (PRValues/XValues) and RValues References
+* Move functions
+* Reference collapsing
+* Perfect forwarding
+* RAII (Resource Acquisition is Initialization) and move semantics
+* Disabling copy operators in classes
+
 ### ErrorHandling
 Knowledge of Error Handling:
 * Why not simply use error codes
@@ -23,7 +35,7 @@ Knowledge of Error Handling:
 * Constructor/destructor during stack unwinding
 * std::exception
 * Exception safety (basic, strong, no-throw guarantees)
-* Custom exceptin classes
+* Custom exception classes
 
 ### File-Stream
 Examples of file handling and use of stream (this one has little comments inside).
@@ -32,7 +44,7 @@ Examples of file handling and use of stream (this one has little comments inside
 Examples of these very simple classes which overload function call operator "()".
 
 ### GenericAlgorithms
-Knowledge of generic algorithms (with standard and functor/lamba predicates):
+Knowledge of generic algorithms (with standard and functor/lambda predicates):
 * find, find_if
 * sort
 * count, count_if
@@ -55,7 +67,7 @@ Knowledge of generic algorithms (with standard and functor/lamba predicates):
 
 ### Inheritance-Polymorphism
 Knowledge in Inheritance and Polymorphism:
-* Static type and dinamic binding
+* Static type and dynamic binding
 * Virtual class management
   * Virtual functions 
   * Compiler's structure to manage virtual functions (vtable)
@@ -105,6 +117,6 @@ Examples of generic algorithms shuffle and generate_n with random functions.
 Knowledge of:
 * Vector
 * Array
-* BuiltIn Array (C-standard)
+* Built-In Array (C-standard)
 * String
 * C-Style String (C-standard)
