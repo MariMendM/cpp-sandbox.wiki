@@ -94,5 +94,17 @@ Knowledge of:
 * Pre/postfix operators
 
 ### RandomNumbers
+Knowledge of random functions for number generation:
+* rand
+* srand
+* random_device
+* random engines/distributions (mt19937, uniform_int/real_distribution, bernoulli_distribution)
+Examples of generic algorithms shuffle and generate_n with random functions.
 
 ### Vector-String-Array
+Knowledge of:
+* Vector
+* Array
+* BuiltIn Array (C-standard)
+* String
+* C-Style String (C-standard)
