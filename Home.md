@@ -20,7 +20,7 @@ Knowledge of Containers:
 ### CopyMoveSemantics
 Knowledge of where language performs copy operations and how they can be turned into move operations for performance:
 * Where to find copy operations in traditional C++
-* Copy elision optimization by compiler
+* Copy elision optimization by compiler (return value / name returned value optimizations)
 * LValues, RValues (PRValues/XValues) and RValues References
 * Move functions
 * Reference collapsing
