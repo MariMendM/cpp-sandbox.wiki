@@ -39,7 +39,7 @@ Knowledge of Error Handling:
 * Custom exception classes
 
 ### File-Stream
-Examples of file handling and use of stream (this one has little comments inside).
+Examples of file handling and use of stream.
 
 ### Functor
 Examples of these very simple classes which overload function call operator "()".
