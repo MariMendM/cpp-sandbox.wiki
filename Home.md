@@ -22,12 +22,13 @@ Knowledge of Containers:
 Knowledge of where language performs copy operations and how they can be turned into move operations for performance:
 * Where to find copy operations in traditional C++
 * Copy elision optimization by compiler (return value / name returned value optimizations)
-* LValues, RValues (PRValues/XValues) and RValues References
-* Move functions
-* Reference collapsing
-* Perfect forwarding
+* LValues, RValues (PRValues/XValues)
+* Move semantics and Rvalues References
+* std:: move
+* Reference collapsing (universal reference)
+* Perfect forwarding and std::forward
 * RAII (Resource Acquisition is Initialization) and move semantics
-* Disabling copy operators in classes
+* Disabling copy operators in classes (a bit of unique_ptr also)
 
 ### ErrorHandling
 Knowledge of Error Handling:
@@ -121,3 +122,6 @@ Knowledge of:
 * Built-In Array (C-standard)
 * String
 * C-Style String (C-standard)
+
+## FOLDER "minor-codes"
+Contains some example of minor codes, very simple things!
